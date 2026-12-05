@@ -1,7 +1,7 @@
 # Universal Player
 
 <p align="center">
-  <img src="https://img.shields.io/badge/npm-0.0.1-blue?logo=npm&logoColor=white" alt="npm package 0.0.1">
+  <img src="https://img.shields.io/badge/npm-1.0.0-blue?logo=npm&logoColor=white" alt="npm package 1.0.0">
   <img src="https://img.shields.io/badge/status-experience%20release-orange" alt="Experience release">
   <img src="https://img.shields.io/badge/npm%20registry-published-blue" alt="Published on npm">
   <img src="https://img.shields.io/badge/TypeScript-declarations-blue?logo=typescript&logoColor=white" alt="TypeScript declarations included">
@@ -114,9 +114,9 @@
 <table align="center">
   <tr>
     <td align="center" width="50%">
-      <a href="./examples/README.md" target="_blank"><img src="https://img.shields.io/badge/Runnable_Examples-1976D2?style=for-the-badge&logo=vite&logoColor=white" alt="Runnable Examples"/></a><br/><br/>
-      <sub><b>Runnable Examples</b></sub><br/>
-      <sub>Vanilla, React, Vue, Angular and Svelte apps</sub>
+      <a href="https://stackblitz.com/edit/vitejs-vite-ynzqzzjk" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/StackBlitz_Playground-1389FD?style=for-the-badge&logo=stackblitz&logoColor=white" alt="StackBlitz Playground"/></a><br/><br/>
+      <sub><b>StackBlitz Playground</b></sub><br/>
+      <sub>Run and edit the live player in your browser</sub>
     </td>
     <td align="center" width="50%">
       <a href="./docs/README.md" target="_blank"><img src="https://img.shields.io/badge/Documentation_Index-1976D2?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Documentation Index"/></a><br/><br/>
@@ -133,7 +133,7 @@
     <td align="center" width="50%">
       <a href="https://www.npmjs.com/package/@codewithrajat/universal-player" target="_blank"><img src="https://img.shields.io/badge/npm_Package-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm Package"/></a><br/><br/>
       <sub><b>npm Registry</b></sub><br/>
-      <sub>Package page — published as v0.0.1</sub>
+      <sub>Package page — published as v1.0.0</sub>
     </td>
   </tr>
   <tr>
@@ -159,7 +159,7 @@
 
 The package is ESM-only, browser-first, dependency-free at the core and validated with strict TypeScript, publint, attw, a tarball allowlist and a browser-import scan.
 
-> **Published on npm:** `@codewithrajat/universal-player@0.0.1` is available from the public npm registry. Install it with `npm install @codewithrajat/universal-player` and import from the package subpaths shown below. Verify with `npm view @codewithrajat/universal-player version`.
+> **Published on npm:** `@codewithrajat/universal-player@1.0.0` is available from the public npm registry. Install it with `npm install @codewithrajat/universal-player` and import from the package subpaths shown below. Verify with `npm view @codewithrajat/universal-player version`.
 
 > **Status: experience release.** Native playback, images, HLS, DASH, YouTube/Vimeo time sync, adaptive controls, chapters, playlists, thumbnails, caption menus, in-player surveys and a YouTube-style control surface are implemented. Ads, Chromecast SDK and 360/VR remain contract-only. See [docs/features.md](./docs/features.md).
 
@@ -915,7 +915,7 @@ for meaningful transitions such as play, pause, seek completion or track changes
 <details>
 <summary><strong>Does it support DRM?</strong></summary>
 
-**No.** DRM (Widevine/FairPlay/PlayReady) is explicitly out of scope for `0.0.1`.
+**No.** DRM (Widevine/FairPlay/PlayReady) is explicitly out of scope for `1.0.0`.
 The player does not include EME or license-server integration.
 
 </details>
@@ -933,7 +933,7 @@ enforced yet; inspect `dist/entries/core.js` and its imports after `pnpm run bui
 <details>
 <summary><strong>Is it production-ready?</strong></summary>
 
-`0.0.1` is an **experience release**. Implemented: native playback, images, HLS,
+`1.0.0` is an **experience release**. Implemented: native playback, images, HLS,
 DASH, embeds, chunked sources, adaptive controls, captions, chapters, playlist,
 surveys, resume, analytics, theming, i18n, shortcuts and six adapter surfaces. Partial:
 live/DVR UI. Scaffolded: ads, Chromecast SDK, 360/VR and a formal axe audit. Out of
@@ -1404,7 +1404,7 @@ UX and on the server for trust.
 
 ## Statistics
 
-[![npm](https://img.shields.io/badge/npm-0.0.1-blue?logo=npm)](https://www.npmjs.com/package/@codewithrajat/universal-player)
+[![npm](https://img.shields.io/badge/npm-1.0.0-blue?logo=npm)](https://www.npmjs.com/package/@codewithrajat/universal-player)
 [![GitHub issues](https://img.shields.io/github/issues/malikrajat/universal-player.svg)](https://github.com/malikrajat/universal-player/issues)
 [![GitHub stars](https://img.shields.io/github/stars/malikrajat/universal-player.svg?style=social)](https://github.com/malikrajat/universal-player/stargazers)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/malikrajat/universal-player/blob/main/LICENSE)
@@ -1510,7 +1510,7 @@ Special thanks to:
 | **@codewithrajat/rm-ng-typeahead** | Angular autocomplete/typeahead component with search suggestions and keyboard navigation        | [![npm](https://img.shields.io/npm/v/@codewithrajat/rm-ng-typeahead.svg)](https://www.npmjs.com/package/@codewithrajat/rm-ng-typeahead) |
 | **@codewithrajat/rm-ng-editor**    | Rich text editor component for Angular applications with customizable toolbar support           | [![npm](https://img.shields.io/npm/v/@codewithrajat/rm-ng-editor.svg)](https://www.npmjs.com/package/@codewithrajat/rm-ng-editor) |
 | **@codewithrajat/universal-document-viewer**    | Rich text editor component for Angular applications with customizable toolbar support           | [![npm](https://img.shields.io/npm/v/@codewithrajat/universal-document-viewer.svg)](https://www.npmjs.com/package/@codewithrajat/universal-document-viewer) |
-| **@codewithrajat/universal-player** | Framework-agnostic universal media player for video, audio, images and embeds. One headless TypeScript core, one `<universal-player>` web component and adapters for React, Vue, Angular, Svelte 4 and Svelte 5. Automatic engine selection across native, HLS, DASH, YouTube, Vimeo, generic embed and chunked playback. **Zero runtime dependencies, tree-shakeable, ESM-only** — built-in captions, quality, chapters, playlists, surveys, theming, i18n, keyboard shortcuts and WCAG 2.2 AA-oriented markup. |  [![npm](https://img.shields.io/badge/npm-0.0.1-blue?logo=npm)](https://www.npmjs.com/package/@codewithrajat/universal-player) |
+| **@codewithrajat/universal-player** | Framework-agnostic universal media player for video, audio, images and embeds. One headless TypeScript core, one `<universal-player>` web component and adapters for React, Vue, Angular, Svelte 4 and Svelte 5. Automatic engine selection across native, HLS, DASH, YouTube, Vimeo, generic embed and chunked playback. **Zero runtime dependencies, tree-shakeable, ESM-only** — built-in captions, quality, chapters, playlists, surveys, theming, i18n, keyboard shortcuts and WCAG 2.2 AA-oriented markup. |  [![npm](https://img.shields.io/badge/npm-1.0.0-blue?logo=npm)](https://www.npmjs.com/package/@codewithrajat/universal-player) |
 
 ---
 
