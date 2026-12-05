@@ -239,7 +239,8 @@
   "license": "MIT",
   "author": {
     "name": "Rajat Malik",
-    "url": "https://github.com/malikrajat"
+    "url": "https://github.com/malikrajat",
+    "email": "support@rajatmalik.dev"
   },
   "repository": {
     "type": "git",
